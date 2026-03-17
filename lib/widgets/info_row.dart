@@ -19,11 +19,12 @@ class InfoRow extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(6),
           decoration: BoxDecoration(
-            color: Colors.grey.shade200,
+            color: Colors.blue.shade700,
             borderRadius: BorderRadius.circular(8),
           ),
           child: Icon(
             icon,
+            color: Colors.white,
             size: 16,
           ),
         ),
