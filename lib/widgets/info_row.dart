@@ -14,8 +14,23 @@ class InfoRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Icon(icon, size: 18),
+
+        //Rounded-Square icon background
+        Container(
+          padding: const EdgeInsets.all(6),
+          decoration: BoxDecoration(
+            color: Colors.grey.shade200,
+            borderRadius: BorderRadius.circular(8),
+          ),
+          child: Icon(
+            icon,
+            size: 16,
+          ),
+        ),
+
         const SizedBox(width: 5),
+
+        //Text
         Text(text),
       ],
     );
