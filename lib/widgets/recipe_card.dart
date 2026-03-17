@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'info_row.dart';
+import 'ingredient_list.dart';
+import '../constants/styles.dart';
 
 class RecipeCard extends StatelessWidget{
   const RecipeCard({super.key});
@@ -15,7 +18,7 @@ class RecipeCard extends StatelessWidget{
             ),
             elevation:8,
             child: Column(
-              mainAxisAlignment: MainAxisSize.min,
+              mainAxisSize: MainAxisSize.min,
               children: [
 
                 //image here
@@ -41,69 +44,62 @@ class RecipeCard extends StatelessWidget{
                       //Title here
                       Text(
                         "Lemon Herb Roasted Chicken",
-                        style: TextStyle(
-                          fontSize: 18
-                          fontWeight: FontWeight.bold,
-                        ),
+                        style: titleStyle,
                       ),
-
+                      
                       SizedBox(height: 10),
 
                       //Info Row
                       Row(
                         children: [
-                          Icon(Icons.access_time, size: 18),
-                          SizedBox(width: 5),
-                          Text("Prep: 15 mins"),
+                          InfoRow(
+                            icon: Icons.access_time, 
+                            text: "Prep: 15 min"),
 
-                          SizedBox(width: 15),
+                          const SizedBox(width: 15),
 
-                          Icon(Icons.restaurant, size: 18),
-                          SizedBox(width: 5),
-                          Text("Easy"),
+                          InfoRow(
+                            icon: Icons.restaurant, 
+                            text: "Easy",
+                          ),
                         ],
                       ),
 
                       SizedBox(height: 8),
 
-                      Row(
-                        children: [
-                          Icon(Icons.star, size: 18),
-                          SizedBox(width: 5),
-                          Text("Cook: 45 mins"),
-                        ],
-                      ),  
-
+                      InfoRow(
+                        icon: Icons.star, 
+                        text: "Cook: 45 min",
+                      ),
+                      
                       SizedBox(height: 12),
 
                       //Ingredients Title
                       Text(
                         "Ingredients:",
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
-                        ),
+                          style: sectionTitle,
                       ),
-
+                      
                       SizedBox(height: 6),
 
                       //Ingredients List
-                      Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text("• 1 Whole chicken "),
-                          Text("• Lemons "),
-                          Text("• Fresh rosemary "),
-                          Text("• Garlic "),
-                          Text("• Olive Oil"),
-                        ]
+      
+                      IngredientList(
+                        ingredients: [
+                          "1 whole chicken",
+                          "lemons",
+                          "Fresh rosemary",
+                          "Garlic",
+                          "Olive oil",
+                        ],
                       ),
                     ],
-                  )
-                )
+                  ),
+                ),
               ],
             ),
           ),
-          
+
           //Heart Icon
           Positioned(
             bottom: 10,
