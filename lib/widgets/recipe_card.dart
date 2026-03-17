@@ -60,7 +60,7 @@ class RecipeCard extends StatelessWidget{
 
                           InfoRow(
                             icon: Icons.restaurant, 
-                            text: "Easy",
+                            text: "Difficulty: Easy",
                           ),
                         ],
                       ),
@@ -88,9 +88,10 @@ class RecipeCard extends StatelessWidget{
                         ingredients: [
                           "1 whole chicken",
                           "lemons",
+                          "lemons",
                           "Fresh rosemary",
-                          "Garlic",
-                          "Olive oil",
+                          "Resiple cormam",
+                          "Pelite 1 ont Chicken",
                         ],
                       ),
                     ],
